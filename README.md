@@ -6,6 +6,8 @@
 [![Engine](https://shields.io)](https://gumroad.com)
 [![Deployment](https://shields.io)](https://gumroad.com)
 
+<img width="326" height="449" alt="screen_2026-11-27 172752" src="https://github.com/user-attachments/assets/c217b8a3-603e-4347-b5eb-3a4bb92165fd" />
+
 ---
 
 ## Overview
