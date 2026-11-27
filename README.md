@@ -32,6 +32,8 @@ Test the real-world recognition accuracy, response speed, and Biometric Trust In
 2. Extract the archive into a local folder and run **`RealVox_Enterprise_Sandbox.exe`**.
 3. Follow the included `QUICKSTART_REALVOX.txt` guide to enroll your voice and test live speaker verification.
 
+🎥 **Live Offline Demo (Unedited):** [Watch on YouTube](https://www.youtube.com/watch?v=0UdlbpkcyrU)
+
 ### Sandbox Package Integrity (SHA-256)
 * **File:** `RealVox-Windows-Sandbox.zip`
 * **SHA-256:** `BAB29EF1E42680D1D4FC7331800254B6016E1146416B4BD0DD1E4CC98A976A93`
